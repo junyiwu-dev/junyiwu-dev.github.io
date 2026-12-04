@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Junyi Wu</title>
+  <meta name="description" content="Junyi Wu — Ph.D. student at the University of Washington working on sample-efficient reinforcement learning.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="page">
+
+  <!-- ===================== Header ===================== -->
+  <section class="header">
+    <div class="intro">
+      <h1 class="name">Junyi Wu</h1>
+      <p>
+        I am a Ph.D. student in Industrial &amp; Systems Engineering at the
+        <a href="https://www.washington.edu/">University of Washington</a>,
+        advised by Prof. Dan Li.
+      </p>
+      <p>
+        My research is on <strong>sample-efficient reinforcement learning</strong> with solid theoretical grounding.
+        I look for low-rank tensor and spectral structure in value functions and transition dynamics,
+        and use it to make online, model-free RL learn from far fewer interactions.
+        I also work on multimodal physiological monitoring (EEG and eye tracking) for robotic-assisted surgery,
+        together with Dr. Jackie Cha.
+      </p>
+      <p>
+        Before UW, I received an M.S. in Industrial &amp; Systems Engineering from the University of Wisconsin–Madison
+        and a B.S. in Econometrics and Data Science from the University of Amsterdam.
+      </p>
+      <p class="links">
+        <a href="mailto:junyiwu@uw.edu">Email</a> &nbsp;/&nbsp;
+        <a href="cv.pdf">CV</a> &nbsp;/&nbsp;
+        <a href="https://scholar.google.com/">Google Scholar</a> &nbsp;/&nbsp;
+        <a href="https://github.com/junyiwu-dev">GitHub</a> &nbsp;/&nbsp;
+        <a href="https://www.linkedin.com/in/junyi-wu-6b8b221a7/">LinkedIn</a>
+      </p>
+    </div>
+    <div class="photo">
+      <img src="images/profile.svg" alt="profile photo">
+    </div>
+  </section>
+
+  <!-- ===================== Research ===================== -->
+  <section>
+    <h2>Research</h2>
+    <p class="section-note">
+      I am interested in reinforcement learning, representation learning, and low-rank / tensor methods.
+      <span class="hl-legend">Highlighted</span> papers are representative of my work.
+    </p>
+
+    <!-- FaStR -->
+    <div class="paper highlight">
+      <div class="thumb"><img src="images/fastr.svg" alt="FaStR overview"></div>
+      <div class="info">
+        <a class="title" href="https://arxiv.org/abs/2607.13498">Factorized Spectral Representations for Reinforcement Learning</a>
+        <div class="authors"><strong>Junyi Wu</strong>, Dan Li</div>
+        <div class="venue"><em>NeurIPS</em>, 2026</div>
+        <div class="paper-links">
+          <a href="https://arxiv.org/abs/2607.13498">arXiv</a> /
+          <a href="https://neurips.cc/virtual/2026/poster/149364">poster</a> /
+          <a href="https://github.com/junyiwu-dev/fastr">code</a>
+        </div>
+        <p class="desc">
+          Treats the transition kernel as a three-way tensor over states, actions, and next states, and learns
+          a separate encoder for each through a CP decomposition. The factored form needs fewer samples to
+          learn a useful representation, and lets the state factor transfer intact when only the action mapping changes.
+        </p>
+      </div>
+    </div>
+
+    <!-- TEQL -->
+    <div class="paper highlight">
+      <div class="thumb"><img src="images/teql.jpg" alt="TEQL learning curves"></div>
+      <div class="info">
+        <a class="title" href="https://arxiv.org/abs/2511.03595">Tensor-Efficient High-Dimensional Q-learning</a>
+        <div class="authors"><strong>Junyi Wu</strong>, Dan Li</div>
+        <div class="venue"><em>Technometrics</em>, 2026</div>
+        <div class="paper-links">
+          <a href="https://arxiv.org/abs/2511.03595">arXiv</a> /
+          <a href="https://github.com/junyiwu-dev/tensor-efficient-q-learning">code</a>
+        </div>
+        <p class="desc">
+          Represents the Q-function as a low-rank CP tensor over a discretized state-action space, and uses the
+          decomposition's own approximation error, together with visit counts, to steer exploration toward
+          uncertain actions. Outperforms matrix-based and deep RL baselines in sample efficiency.
+        </p>
+        <div class="award">INFORMS QSR Best Student Paper Finalist, 2025</div>
+      </div>
+    </div>
+
+    <!-- Surgery -->
+    <div class="paper">
+      <div class="thumb"><img src="images/surgery.svg" alt="EEG and eye-tracking dual-stream classifier"></div>
+      <div class="info">
+        <span class="title">Transparency in Cybersecurity Alerts During Simulated Surgical Tasks: Physiological Detection and Classification of Cyberattacks</span>
+        <div class="authors">Matthew Ball*, <strong>Junyi Wu*</strong>, Dan Li, Jackie Cha</div>
+        <div class="venue"><em>IISE Transactions on Healthcare Systems Engineering</em>, 2026</div>
+        <div class="paper-links muted">paper link coming soon</div>
+        <p class="desc">
+          Detects and classifies cyberattacks on a surgical robot in real time from the operator's EEG and
+          eye-tracking signals, using a dual-stream CNN that fuses both modalities.
+        </p>
+        <div class="note">* equal contribution</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== Education ===================== -->
+  <section>
+    <h2>Education</h2>
+    <table class="edu">
+      <tr>
+        <td><strong>University of Washington</strong>, Seattle<br>Ph.D. in Industrial &amp; Systems Engineering</td>
+        <td class="date">2025 – present</td>
+      </tr>
+      <tr>
+        <td><strong>University of Wisconsin–Madison</strong><br>M.S. in Industrial &amp; Systems Engineering</td>
+        <td class="date">2023 – 2025</td>
+      </tr>
+      <tr>
+        <td><strong>University of Amsterdam</strong><br>B.S. in Econometrics and Data Science</td>
+        <td class="date">2020 – 2023</td>
+      </tr>
+    </table>
+  </section>
+
+  <!-- ===================== Honors ===================== -->
+  <section>
+    <h2>Honors</h2>
+    <ul class="plain">
+      <li>INFORMS QSR Best Student Paper Finalist, 2025</li>
+      <li>Outstanding Bachelor's Thesis Award, University of Amsterdam</li>
+      <li>Amsterdam Merit Scholarship</li>
+    </ul>
+  </section>
+
+  <footer>
+    Layout inspired by <a href="https://jonbarron.info/">Jon Barron's</a> academic website.
+  </footer>
+
+</main>
+</body>
+</html>
